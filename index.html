@@ -1,0 +1,1725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IOCL Lucknow — Detailed Operations Report 2025-26</title>
+  <meta name="description" content="Comprehensive report on the working of Indian Oil Corporation Limited (IOCL) Lucknow — covering operations, supply chain, financials, CSR, and green energy initiatives."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet"/>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --iocl-red: #d32f2f;
+      --iocl-orange: #f57c00;
+      --iocl-gold: #fbc02d;
+      --iocl-dark: #1a1a2e;
+      --iocl-darker: #0f0f1a;
+      --iocl-card: #16213e;
+      --iocl-card2: #0d1b2a;
+      --text-primary: #f0f0f0;
+      --text-secondary: #b0b8c4;
+      --text-muted: #6b7a8d;
+      --border: rgba(255,255,255,0.08);
+      --accent-green: #00c853;
+      --accent-blue: #2979ff;
+      --accent-purple: #7c4dff;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--iocl-darker);
+      color: var(--text-primary);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    /* ─── HERO ─────────────────────────────────────── */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      overflow: hidden;
+      padding: 2rem;
+    }
+
+    .hero-bg {
+      position: absolute; inset: 0;
+      background: linear-gradient(135deg, #0f0f1a 0%, #1a0a00 40%, #0a0a1a 100%);
+    }
+
+    .hero-img {
+      position: absolute; inset: 0;
+      background-image: url('C:/Users/ABHI/.gemini/antigravity/brain/3675975c-206a-4fcd-8303-83842791a0fe/iocl_terminal_lucknow_1779632157117.png');
+      background-size: cover;
+      background-position: center;
+      opacity: 0.18;
+    }
+
+    .hero-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to bottom, rgba(15,15,26,0.3) 0%, rgba(15,15,26,0.85) 70%, var(--iocl-darker) 100%);
+    }
+
+    .hero-content { position: relative; z-index: 2; max-width: 900px; }
+
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(211,47,47,0.15);
+      border: 1px solid rgba(211,47,47,0.4);
+      color: #ff8a80;
+      padding: 6px 18px; border-radius: 50px;
+      font-size: 0.78rem; font-weight: 600; letter-spacing: 1.5px;
+      text-transform: uppercase; margin-bottom: 1.5rem;
+      animation: fadeDown 0.8s ease both;
+    }
+
+    .hero-badge::before { content: '●'; font-size: 0.6rem; animation: pulse 2s infinite; }
+
+    @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.3} }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.2rem, 5.5vw, 4.2rem);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 0.5rem;
+      animation: fadeDown 0.9s ease 0.1s both;
+    }
+
+    .hero h1 span {
+      background: linear-gradient(135deg, var(--iocl-red), var(--iocl-orange), var(--iocl-gold));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+
+    .hero-sub {
+      font-size: 1.15rem; color: var(--text-secondary);
+      margin-bottom: 1.5rem;
+      animation: fadeDown 1s ease 0.2s both;
+    }
+
+    .hero-meta {
+      display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap;
+      font-size: 0.82rem; color: var(--text-muted);
+      animation: fadeDown 1.1s ease 0.3s both;
+    }
+
+    .hero-meta span { display: flex; align-items: center; gap: 5px; }
+
+    .hero-kpis {
+      display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap;
+      margin-top: 3rem;
+      animation: fadeUp 1.2s ease 0.4s both;
+    }
+
+    .hero-kpi {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(12px);
+      padding: 1.2rem 1.8rem; border-radius: 16px;
+      text-align: center; min-width: 130px;
+      transition: transform 0.3s, border-color 0.3s;
+    }
+
+    .hero-kpi:hover { transform: translateY(-4px); border-color: var(--iocl-orange); }
+
+    .hero-kpi-num {
+      font-size: 1.9rem; font-weight: 800;
+      background: linear-gradient(135deg, var(--iocl-orange), var(--iocl-gold));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+
+    .hero-kpi-label { font-size: 0.72rem; color: var(--text-muted); margin-top: 2px; text-transform: uppercase; letter-spacing: 0.8px; }
+
+    @keyframes fadeDown { from{opacity:0;transform:translateY(-20px)} to{opacity:1;transform:translateY(0)} }
+    @keyframes fadeUp   { from{opacity:0;transform:translateY(20px)}  to{opacity:1;transform:translateY(0)} }
+
+    /* ─── NAV ──────────────────────────────────────── */
+    .toc-nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(15,15,26,0.92);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border);
+      padding: 0.6rem 2rem;
+      display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;
+      overflow-x: auto;
+    }
+
+    .toc-brand {
+      font-weight: 800; font-size: 0.9rem;
+      background: linear-gradient(135deg, var(--iocl-red), var(--iocl-orange));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      white-space: nowrap; margin-right: 1rem;
+    }
+
+    .toc-nav a {
+      color: var(--text-muted); text-decoration: none;
+      font-size: 0.78rem; font-weight: 500; white-space: nowrap;
+      padding: 4px 10px; border-radius: 6px;
+      transition: all 0.2s;
+    }
+
+    .toc-nav a:hover { color: var(--iocl-orange); background: rgba(245,124,0,0.1); }
+
+    /* ─── LAYOUT ────────────────────────────────────── */
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+
+    section { padding: 5rem 0; }
+
+    .section-label {
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 2px;
+      text-transform: uppercase; color: var(--iocl-orange);
+      margin-bottom: 0.5rem;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+      font-weight: 700; margin-bottom: 1rem;
+    }
+
+    .section-title span {
+      background: linear-gradient(135deg, var(--iocl-red), var(--iocl-orange));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+
+    .section-desc { color: var(--text-secondary); max-width: 680px; margin-bottom: 3rem; font-size: 1.05rem; }
+
+    .divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--iocl-orange), transparent);
+      margin: 0.5rem 0 2.5rem;
+      width: 80px;
+    }
+
+    /* ─── CARDS ─────────────────────────────────────── */
+    .card {
+      background: var(--iocl-card);
+      border: 1px solid var(--border);
+      border-radius: 20px; padding: 1.8rem;
+      transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(245,124,0,0.3);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.2rem; }
+
+    /* ─── STAT CARDS ─────────────────────────────────── */
+    .stat-card {
+      background: var(--iocl-card);
+      border: 1px solid var(--border);
+      border-radius: 16px; padding: 1.5rem;
+      text-align: center;
+      position: relative; overflow: hidden;
+      transition: all 0.3s;
+    }
+
+    .stat-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 3px;
+      background: linear-gradient(90deg, var(--iocl-red), var(--iocl-orange), var(--iocl-gold));
+    }
+
+    .stat-card:hover { transform: translateY(-4px); border-color: rgba(245,124,0,0.3); }
+
+    .stat-icon { font-size: 2rem; margin-bottom: 0.8rem; }
+
+    .stat-num {
+      font-size: 2.2rem; font-weight: 800;
+      background: linear-gradient(135deg, var(--iocl-orange), var(--iocl-gold));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+
+    .stat-label { font-size: 0.78rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.8px; margin-top: 4px; }
+    .stat-sub { font-size: 0.85rem; color: var(--text-secondary); margin-top: 4px; }
+
+    /* ─── CHARTS ─────────────────────────────────────── */
+    .chart-wrapper {
+      background: var(--iocl-card);
+      border: 1px solid var(--border);
+      border-radius: 20px; padding: 1.8rem;
+      position: relative;
+    }
+
+    .chart-title {
+      font-size: 1.05rem; font-weight: 700; margin-bottom: 0.3rem;
+    }
+
+    .chart-subtitle { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 1.5rem; }
+
+    canvas { max-height: 320px; }
+
+    /* ─── IMAGES ─────────────────────────────────────── */
+    .img-card {
+      border-radius: 20px; overflow: hidden;
+      border: 1px solid var(--border);
+      position: relative;
+    }
+
+    .img-card img {
+      width: 100%; height: 280px; object-fit: cover;
+      display: block; transition: transform 0.5s;
+    }
+
+    .img-card:hover img { transform: scale(1.04); }
+
+    .img-caption {
+      position: absolute; bottom: 0; left: 0; right: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.85), transparent);
+      padding: 2rem 1.2rem 1rem;
+      font-size: 0.88rem; font-weight: 600;
+    }
+
+    .img-caption small { display: block; color: var(--text-muted); font-size: 0.75rem; font-weight: 400; }
+
+    /* ─── TIMELINE ──────────────────────────────────── */
+    .timeline { position: relative; padding-left: 2rem; }
+
+    .timeline::before {
+      content: '';
+      position: absolute; left: 0; top: 0; bottom: 0; width: 2px;
+      background: linear-gradient(to bottom, var(--iocl-red), var(--iocl-orange), var(--iocl-gold));
+    }
+
+    .tl-item { position: relative; padding: 0 0 2rem 2rem; }
+
+    .tl-dot {
+      position: absolute; left: -2rem; top: 0;
+      width: 14px; height: 14px; border-radius: 50%;
+      background: var(--iocl-orange);
+      border: 3px solid var(--iocl-darker);
+      box-shadow: 0 0 12px rgba(245,124,0,0.5);
+      transform: translateX(-6px);
+    }
+
+    .tl-label { font-size: 0.78rem; color: var(--iocl-orange); font-weight: 700; text-transform: uppercase; letter-spacing: 1px; }
+    .tl-title { font-size: 1rem; font-weight: 700; margin: 0.2rem 0; }
+    .tl-desc { font-size: 0.88rem; color: var(--text-secondary); }
+
+    /* ─── TABLE ─────────────────────────────────────── */
+    .data-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    .data-table th {
+      background: rgba(245,124,0,0.12);
+      color: var(--iocl-orange); font-weight: 700;
+      padding: 0.9rem 1rem; text-align: left;
+      border-bottom: 2px solid rgba(245,124,0,0.3);
+      font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.8px;
+    }
+    .data-table td {
+      padding: 0.85rem 1rem; border-bottom: 1px solid var(--border);
+      color: var(--text-secondary); vertical-align: top;
+    }
+    .data-table tr:hover td { background: rgba(255,255,255,0.03); color: var(--text-primary); }
+    .data-table td:first-child { color: var(--text-primary); font-weight: 600; }
+
+    /* ─── PROGRESS BARS ─────────────────────────────── */
+    .progress-item { margin-bottom: 1.2rem; }
+    .progress-header { display: flex; justify-content: space-between; font-size: 0.88rem; margin-bottom: 5px; }
+    .progress-label { font-weight: 600; }
+    .progress-val { color: var(--iocl-orange); font-weight: 700; }
+    .progress-bar { height: 8px; background: rgba(255,255,255,0.07); border-radius: 10px; overflow: hidden; }
+    .progress-fill {
+      height: 100%; border-radius: 10px;
+      background: linear-gradient(90deg, var(--iocl-red), var(--iocl-orange));
+      transition: width 1.5s ease;
+    }
+
+    /* ─── HIGHLIGHT BOX ─────────────────────────────── */
+    .highlight-box {
+      background: linear-gradient(135deg, rgba(211,47,47,0.12), rgba(245,124,0,0.08));
+      border: 1px solid rgba(245,124,0,0.25);
+      border-radius: 16px; padding: 1.5rem 2rem;
+      margin: 1.5rem 0;
+    }
+
+    .highlight-box.green {
+      background: linear-gradient(135deg, rgba(0,200,83,0.1), rgba(0,150,63,0.06));
+      border-color: rgba(0,200,83,0.25);
+    }
+
+    .highlight-box.blue {
+      background: linear-gradient(135deg, rgba(41,121,255,0.1), rgba(21,101,192,0.06));
+      border-color: rgba(41,121,255,0.25);
+    }
+
+    /* ─── SUPPLY CHAIN ──────────────────────────────── */
+    .supply-chain {
+      display: flex; align-items: center; flex-wrap: wrap;
+      gap: 0; justify-content: center; margin: 2rem 0;
+    }
+
+    .sc-step {
+      background: var(--iocl-card);
+      border: 1px solid var(--border);
+      border-radius: 14px; padding: 1.2rem 1rem;
+      text-align: center; min-width: 130px; flex: 1;
+      transition: all 0.3s;
+    }
+
+    .sc-step:hover { border-color: var(--iocl-orange); transform: translateY(-4px); }
+
+    .sc-icon { font-size: 2rem; margin-bottom: 0.5rem; }
+    .sc-title { font-size: 0.8rem; font-weight: 700; }
+    .sc-sub { font-size: 0.7rem; color: var(--text-muted); margin-top: 2px; }
+
+    .sc-arrow {
+      font-size: 1.5rem; color: var(--iocl-orange);
+      flex-shrink: 0; padding: 0 0.3rem;
+    }
+
+    /* ─── BADGE ─────────────────────────────────────── */
+    .badge {
+      display: inline-block; padding: 3px 10px; border-radius: 20px;
+      font-size: 0.72rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .badge-orange { background: rgba(245,124,0,0.15); color: var(--iocl-orange); border: 1px solid rgba(245,124,0,0.3); }
+    .badge-green  { background: rgba(0,200,83,0.12);  color: #00c853;            border: 1px solid rgba(0,200,83,0.3); }
+    .badge-red    { background: rgba(211,47,47,0.12);  color: #ff5252;           border: 1px solid rgba(211,47,47,0.3); }
+    .badge-blue   { background: rgba(41,121,255,0.12); color: #448aff;           border: 1px solid rgba(41,121,255,0.3); }
+
+    /* ─── SECTION SEPARATORS ─────────────────────────── */
+    .section-sep {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--border), transparent);
+    }
+
+    /* ─── FOOTER ─────────────────────────────────────── */
+    footer {
+      background: var(--iocl-card2);
+      border-top: 1px solid var(--border);
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+
+    footer .brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem; font-weight: 700;
+      background: linear-gradient(135deg, var(--iocl-red), var(--iocl-orange));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      margin-bottom: 0.5rem;
+    }
+
+    footer p { color: var(--text-muted); font-size: 0.85rem; }
+
+    /* ─── SCROLL REVEAL ─────────────────────────────── */
+    .reveal { opacity: 0; transform: translateY(30px); transition: all 0.7s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* ─── RESPONSIVE ─────────────────────────────────── */
+    @media (max-width: 768px) {
+      section { padding: 3rem 0; }
+      .container { padding: 0 1rem; }
+      .supply-chain { flex-direction: column; align-items: stretch; }
+      .sc-arrow { transform: rotate(90deg); align-self: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════ HERO ═══════════════════════ -->
+<section class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="hero-img"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      📋 &nbsp; Detailed Operations Report — FY 2025–26
+    </div>
+    <h1>Indian Oil Corporation<br/><span>Lucknow</span></h1>
+    <p class="hero-sub">A Comprehensive Report on Working, Operations &amp; Impact<br/>
+    Uttar Pradesh State Office &amp; Lucknow Divisional Office</p>
+    <div class="hero-meta">
+      <span>📅 May 2026</span>
+      <span>📍 Lucknow, Uttar Pradesh</span>
+      <span>🏛️ Ministry of Petroleum &amp; Natural Gas, GOI</span>
+    </div>
+    <div class="hero-kpis">
+      <div class="hero-kpi">
+        <div class="hero-kpi-num">₹8.45L Cr</div>
+        <div class="hero-kpi-label">Revenue FY25</div>
+      </div>
+      <div class="hero-kpi">
+        <div class="hero-kpi-num">41.52%</div>
+        <div class="hero-kpi-label">Market Share</div>
+      </div>
+      <div class="hero-kpi">
+        <div class="hero-kpi-num">5,000+</div>
+        <div class="hero-kpi-label">UP Outlets</div>
+      </div>
+      <div class="hero-kpi">
+        <div class="hero-kpi-num">15 Lakh</div>
+        <div class="hero-kpi-label">LPG Consumers LKO</div>
+      </div>
+      <div class="hero-kpi">
+        <div class="hero-kpi-num">100+</div>
+        <div class="hero-kpi-label">Indane Distributors</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ NAV ═══════════════════════ -->
+<nav class="toc-nav">
+  <span class="toc-brand">⛽ IOCL Lucknow</span>
+  <a href="#overview">Overview</a>
+  <a href="#org">Organisation</a>
+  <a href="#operations">Operations</a>
+  <a href="#supply">Supply Chain</a>
+  <a href="#lpg">LPG</a>
+  <a href="#network">Network</a>
+  <a href="#financials">Financials</a>
+  <a href="#digital">Digital</a>
+  <a href="#green">Green Energy</a>
+  <a href="#csr">CSR</a>
+  <a href="#challenges">Challenges</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- ═══════════════════════ SECTION 1: OVERVIEW ═══════════════════════ -->
+<section id="overview">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Section 01</div>
+      <h2 class="section-title">About <span>IOCL Lucknow</span></h2>
+      <div class="divider"></div>
+      <p class="section-desc">Indian Oil Corporation Limited (IOCL) is India's largest commercial enterprise by revenue and a Fortune Global 500 company. Its Lucknow offices serve as the operational heartbeat for all petroleum activities across Uttar Pradesh — India's most populous state.</p>
+    </div>
+
+    <div class="grid-4 reveal">
+      <div class="stat-card">
+        <div class="stat-icon">🏭</div>
+        <div class="stat-num">1959</div>
+        <div class="stat-label">Year Founded</div>
+        <div class="stat-sub">Indian Oil Company Ltd.</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">🌍</div>
+        <div class="stat-num">#57</div>
+        <div class="stat-label">Fortune Global 500</div>
+        <div class="stat-sub">2024 Rankings</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">⛽</div>
+        <div class="stat-num">40,221</div>
+        <div class="stat-label">Retail Outlets</div>
+        <div class="stat-sub">National Network</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">👥</div>
+        <div class="stat-num">31,000+</div>
+        <div class="stat-label">Employees</div>
+        <div class="stat-sub">Across India</div>
+      </div>
+    </div>
+
+    <div class="grid-2 reveal" style="margin-top:2rem;">
+      <div class="card">
+        <h3 style="margin-bottom:1rem; color:var(--iocl-orange);">🏢 Company Profile</h3>
+        <table class="data-table">
+          <tr><td>Full Name</td><td>Indian Oil Corporation Limited</td></tr>
+          <tr><td>Abbreviation</td><td>IOCL / IndianOil</td></tr>
+          <tr><td>Headquarters</td><td>IndianOil Bhavan, Yusuf Sarai, New Delhi</td></tr>
+          <tr><td>Type</td><td>PSU — Government of India (51.5% stake)</td></tr>
+          <tr><td>Divisions</td><td>Refineries, Pipelines, Marketing, R&amp;D, Business Dev.</td></tr>
+          <tr><td>Listed On</td><td>BSE &amp; NSE (IOC)</td></tr>
+          <tr><td>Chairman &amp; MD</td><td>Government Appointed</td></tr>
+          <tr><td>Net Zero Target</td><td>2046</td></tr>
+        </table>
+      </div>
+      <div class="chart-wrapper">
+        <div class="chart-title">IOCL — Business Segment Mix</div>
+        <div class="chart-subtitle">Revenue contribution by major divisions (estimated)</div>
+        <canvas id="segmentChart"></canvas>
+      </div>
+    </div>
+
+    <div style="margin-top:2rem;" class="reveal">
+      <div class="grid-2">
+        <div class="img-card">
+          <img src="C:/Users/ABHI/.gemini/antigravity/brain/3675975c-206a-4fcd-8303-83842791a0fe/iocl_terminal_lucknow_1779632157117.png" alt="IOCL Lucknow Terminal"/>
+          <div class="img-caption">
+            IOCL Petroleum Terminal — Lucknow
+            <small>Aerial view of fuel depot, storage tanks, and loading gantries</small>
+          </div>
+        </div>
+        <div class="img-card">
+          <img src="C:/Users/ABHI/.gemini/antigravity/brain/3675975c-206a-4fcd-8303-83842791a0fe/lucknow_city_map_1779632249294.png" alt="IOCL Lucknow Location Map"/>
+          <div class="img-caption">
+            IOCL Key Locations — Lucknow City
+            <small>State Office (Gomti Nagar), Divisional Office (Aliganj), Bottling Plant (Arjunganj)</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-sep"></div>
+
+<!-- ═══════════════════════ SECTION 2: ORGANISATION ═══════════════════════ -->
+<section id="org">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Section 02</div>
+      <h2 class="section-title">Organisational <span>Structure</span></h2>
+      <div class="divider"></div>
+      <p class="section-desc">IOCL Lucknow operates through two primary offices — the apex-level Uttar Pradesh State Office and the operational Lucknow Divisional Office — supported by area offices across the state.</p>
+    </div>
+
+    <div class="grid-2 reveal">
+      <div class="card" style="border-color:rgba(211,47,47,0.3)">
+        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1rem;">
+          <div style="font-size:2.5rem;">🏛️</div>
+          <div>
+            <span class="badge badge-red">Apex Office</span>
+            <h3 style="margin-top:0.3rem;">UP State Office</h3>
+          </div>
+        </div>
+        <p style="color:var(--text-secondary);font-size:0.9rem;margin-bottom:1rem;">The apex-level office in UP. Sets strategic direction, policy, and coordinates all divisional offices across the state.</p>
+        <div class="highlight-box">
+          <strong>📍 IndianOil Bhavan, TC-39/V</strong><br/>
+          <span style="color:var(--text-secondary);font-size:0.85rem;">Vibhuti Khand, Gomti Nagar, Lucknow – 226010</span>
+        </div>
+        <ul style="margin-top:1rem;color:var(--text-secondary);font-size:0.88rem;padding-left:1.2rem;">
+          <li>State-level policy &amp; strategy</li>
+          <li>Dealer allotment &amp; LOI issuance</li>
+          <li>Legal, compliance &amp; regulatory liaison</li>
+          <li>HR, Finance &amp; administration oversight</li>
+        </ul>
+      </div>
+
+      <div class="card" style="border-color:rgba(245,124,0,0.3)">
+        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1rem;">
+          <div style="font-size:2.5rem;">🏢</div>
+          <div>
+            <span class="badge badge-orange">Divisional Office</span>
+            <h3 style="margin-top:0.3rem;">Lucknow Divisional Office</h3>
+          </div>
+        </div>
+        <p style="color:var(--text-secondary);font-size:0.9rem;margin-bottom:1rem;">Handles day-to-day operations, dealer relations, and field-level marketing for the Lucknow division specifically.</p>
+        <div class="highlight-box">
+          <strong>📍 Kapoorthala Complex, Sector-F</strong><br/>
+          <span style="color:var(--text-secondary);font-size:0.85rem;">Aliganj, Lucknow</span>
+        </div>
+        <ul style="margin-top:1rem;color:var(--text-secondary);font-size:0.88rem;padding-left:1.2rem;">
+          <li>Dealer compliance monitoring</li>
+          <li>Supply &amp; logistics coordination</li>
+          <li>Retail outlet performance tracking</li>
+          <li>Consumer grievance redressal</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card reveal" style="margin-top:2rem;">
+      <h3 style="color:var(--iocl-orange);margin-bottom:1.5rem;">🗂️ Office Hierarchy &amp; Reporting Structure</h3>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:0.5rem;">
+        <div style="background:linear-gradient(135deg,var(--iocl-red),var(--iocl-orange));color:white;padding:0.8rem 2rem;border-radius:10px;font-weight:700;text-align:center;width:300px;">Marketing Division HQ — New Delhi</div>
+        <div style="color:var(--iocl-orange);font-size:1.5rem;">↓</div>
+        <div style="background:rgba(211,47,47,0.15);border:1px solid rgba(211,47,47,0.3);padding:0.8rem 2rem;border-radius:10px;font-weight:700;text-align:center;width:300px;">UP State Office — Gomti Nagar, Lucknow</div>
+        <div style="color:var(--iocl-orange);font-size:1.5rem;">↓</div>
+        <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;">
+          <div style="background:rgba(245,124,0,0.12);border:1px solid rgba(245,124,0,0.3);padding:0.6rem 1.2rem;border-radius:8px;font-size:0.85rem;font-weight:600;text-align:center;">Lucknow Div. Office</div>
+          <div style="background:rgba(245,124,0,0.12);border:1px solid rgba(245,124,0,0.3);padding:0.6rem 1.2rem;border-radius:8px;font-size:0.85rem;font-weight:600;text-align:center;">Kanpur Area Office</div>
+          <div style="background:rgba(245,124,0,0.12);border:1px solid rgba(245,124,0,0.3);padding:0.6rem 1.2rem;border-radius:8px;font-size:0.85rem;font-weight:600;text-align:center;">Bareilly Area Office</div>
+          <div style="background:rgba(245,124,0,0.12);border:1px solid rgba(245,124,0,0.3);padding:0.6rem 1.2rem;border-radius:8px;font-size:0.85rem;font-weight:600;text-align:center;">Varanasi Area Office</div>
+          <div style="background:rgba(245,124,0,0.12);border:1px solid rgba(245,124,0,0.3);padding:0.6rem 1.2rem;border-radius:8px;font-size:0.85rem;font-weight:600;text-align:center;">Agra Area Office</div>
+        </div>
+        <div style="color:var(--iocl-orange);font-size:1.5rem;">↓</div>
+        <div style="color:var(--text-muted);font-size:0.85rem;text-align:center;">Field Officers → Retail Outlets (Petrol Pumps) → LPG Distributors → End Consumers</div>
+      </div>
+    </div>
+
+    <div class="card reveal" style="margin-top:2rem;">
+      <h3 style="color:var(--iocl-orange);margin-bottom:1.2rem;">🕐 Working Hours Schedule</h3>
+      <table class="data-table">
+        <thead><tr><th>Office / Facility Type</th><th>Working Days</th><th>Timings</th><th>Remarks</th></tr></thead>
+        <tbody>
+          <tr><td>Administrative Offices (State &amp; Divisional)</td><td>Monday – Friday</td><td>9:45 AM – 5:30 PM</td><td>5-day work week</td></tr>
+          <tr><td>Depots &amp; Terminals</td><td>Monday – Saturday</td><td>Shift-based (3 shifts × 8 hrs)</td><td>6-day operations</td></tr>
+          <tr><td>LPG Bottling Plant (Arjunganj)</td><td>All 7 Days</td><td>Continuous / 24×7</td><td>Demand-based production</td></tr>
+          <tr><td>Retail Outlets (Petrol Pumps)</td><td>All 7 Days</td><td>6:00 AM – 10:00 PM (Typical)</td><td>Highway outlets 24×7</td></tr>
+          <tr><td>Quality Control Labs</td><td>Monday – Saturday</td><td>8:00 AM – 6:00 PM</td><td>Sample-based testing</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<div class="section-sep"></div>
+
+<!-- ═══════════════════════ SECTION 3: OPERATIONS ═══════════════════════ -->
+<section id="operations">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Section 03</div>
+      <h2 class="section-title">Key Departments &amp; <span>Functions</span></h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="grid-3 reveal">
+      <div class="card">
+        <div style="font-size:2rem;margin-bottom:0.8rem;">⛽</div>
+        <h4 style="color:var(--iocl-orange);margin-bottom:0.5rem;">Retail Sales</h4>
+        <p style="font-size:0.85rem;color:var(--text-secondary);">Manages 5,000+ petrol pumps in UP. Handles LOIs, dealer agreements, infrastructure compliance, territory management, and retail performance monitoring.</p>
+        <div style="margin-top:1rem;display:flex;flex-wrap:wrap;gap:0.4rem;">
+          <span class="badge badge-orange">Dealer Mgmt</span>
+          <span class="badge badge-orange">LOI Processing</span>
+          <span class="badge badge-orange">Compliance</span>
+        </div>
+      </div>
+      <div class="card">
+        <div style="font-size:2rem;margin-bottom:0.8rem;">🔵</div>
+        <h4 style="color:var(--iocl-orange);margin-bottom:0.5rem;">LPG (Indane)</h4>
+        <p style="font-size:0.85rem;color:var(--text-secondary);">Manages 15 lakh LPG consumers in Lucknow. Oversees Arjunganj Bottling Plant, 100+ distributors, PMUY scheme, PAHAL (DBT), and commercial LPG supply.</p>
+        <div style="margin-top:1rem;display:flex;flex-wrap:wrap;gap:0.4rem;">
+          <span class="badge badge-blue">PMUY</span>
+          <span class="badge badge-blue">PAHAL-DBT</span>
+          <span class="badge badge-blue">Bottling</span>
+        </div>
+      </div>
+      <div class="card">
+        <div style="font-size:2rem;margin-bottom:0.8rem;">🚚</div>
+        <h4 style="color:var(--iocl-orange);margin-bottom:0.5rem;">Operations &amp; Logistics</h4>
+        <p style="font-size:0.85rem;color:var(--text-secondary);">Manages fuel movement from Mathura Refinery via pipelines to Lucknow Terminal and onward by tanker fleet. Maintains inventory, IOT-based tracking, and emergency response.</p>
+        <div style="margin-top:1rem;display:flex;flex-wrap:wrap;gap:0.4rem;">
+          <span class="badge badge-orange">Supply Chain</span>
+          <span class="badge badge-orange">Fleet Mgmt</span>
+          <span class="badge badge-orange">Inventory</span>
+        </div>
+      </div>
+      <div class="card">
+        <div style="font-size:2rem;margin-bottom:0.8rem;">💰</div>
+        <h4 style="color:var(--iocl-orange);margin-bottom:0.5rem;">Finance &amp; Accounts</h4>
+        <p style="font-size:0.85rem;color:var(--text-secondary);">Handles regional budgeting, dealer account management, credit lines, reconciliation, tax compliance, and financial reporting to corporate HQ.</p>
+        <div style="margin-top:1rem;display:flex;flex-wrap:wrap;gap:0.4rem;">
+          <span class="badge badge-green">Budgeting</span>
+          <span class="badge badge-green">Reconciliation</span>
+          <span class="badge badge-green">Tax</span>
+        </div>
+      </div>
+      <div class="card">
+        <div style="font-size:2rem;margin-bottom:0.8rem;">🛢️</div>
+        <h4 style="color:var(--iocl-orange);margin-bottom:0.5rem;">Lubricants (Servo)</h4>
+        <p style="font-size:0.85rem;color:var(--text-secondary);">Markets the Servo brand across automotive, industrial, and marine segments. Manages B2B sales with fleet operators, OEM partners, and industrial customers in UP.</p>
+        <div style="margin-top:1rem;display:flex;flex-wrap:wrap;gap:0.4rem;">
+          <span class="badge badge-orange">Servo Brand</span>
+          <span class="badge badge-orange">B2B Sales</span>
+          <span class="badge badge-orange">OEM Tie-ups</span>
+        </div>
+      </div>
+      <div class="card">
+        <div style="font-size:2rem;margin-bottom:0.8rem;">🔬</div>
+        <h4 style="color:var(--iocl-orange);margin-bottom:0.5rem;">Quality Control</h4>
+        <p style="font-size:0.85rem;color:var(--text-secondary);">Conducts periodic sampling at retail outlets. Tests petrol, diesel, LPG for BIS spec compliance. Investigates adulteration complaints and coordinates with regulators.</p>
+        <div style="margin-top:1rem;display:flex;flex-wrap:wrap;gap:0.4rem;">
+          <span class="badge badge-red">BIS Compliance</span>
+          <span class="badge badge-red">Sampling</span>
+          <span class="badge badge-red">Anti-Adulteration</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-2 reveal" style="margin-top:2rem;">
+      <div class="card">
+        <div style="font-size:2rem;margin-bottom:0.8rem;">👔</div>
+        <h4 style="color:var(--iocl-orange);margin-bottom:0.5rem;">Human Resources &amp; Administration</h4>
+        <p style="font-size:0.85rem;color:var(--text-secondary);margin-bottom:1rem;">Manages regional workforce, training programs, transfers, and employee welfare. Conducts training at IOCL Management Development Institute (MDI).</p>
+        <table class="data-table">
+          <tr><td>Regional Staff</td><td>~500–700 (State + Div Office)</td></tr>
+          <tr><td>Training Programs</td><td>Technical, Safety, Leadership, Digital</td></tr>
+          <tr><td>Employee Welfare</td><td>Canteen, Housing, Medical, IOCL Club</td></tr>
+        </table>
+      </div>
+      <div class="card">
+        <div style="font-size:2rem;margin-bottom:0.8rem;">🌱</div>
+        <h4 style="color:var(--iocl-orange);margin-bottom:0.5rem;">Business Development &amp; Alt. Energy</h4>
+        <p style="font-size:0.85rem;color:var(--text-secondary);margin-bottom:1rem;">Spearheads non-conventional energy and non-fuel retail initiatives across UP, including EV charging, CNG, and highway amenity centres.</p>
+        <table class="data-table">
+          <tr><td>EV Charging</td><td>470+ connection applications in UP</td></tr>
+          <tr><td>CNG Stations</td><td>Expanding on NH corridors</td></tr>
+          <tr><td>Non-Fuel Retail</td><td>Cafés, ATMs, medical kiosks at pumps</td></tr>
+          <tr><td>CBG</td><td>Agri-waste based bio-gas stations</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-sep"></div>
+
+<!-- ═══════════════════════ SECTION 4: SUPPLY CHAIN ═══════════════════════ -->
+<section id="supply">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Section 04</div>
+      <h2 class="section-title">Petroleum Products <span>Supply Chain</span></h2>
+      <div class="divider"></div>
+      <p class="section-desc">IOCL operates a robust, multi-layered supply chain connecting refineries in northern India to every petrol pump in Lucknow and beyond.</p>
+    </div>
+
+    <div class="supply-chain reveal">
+      <div class="sc-step">
+        <div class="sc-icon">🏭</div>
+        <div class="sc-title">Refinery</div>
+        <div class="sc-sub">Mathura / Barauni / Panipat</div>
+      </div>
+      <div class="sc-arrow">→</div>
+      <div class="sc-step">
+        <div class="sc-icon">🔩</div>
+        <div class="sc-title">Pipeline</div>
+        <div class="sc-sub">16,000+ km national network</div>
+      </div>
+      <div class="sc-arrow">→</div>
+      <div class="sc-step">
+        <div class="sc-icon">🏗️</div>
+        <div class="sc-title">Terminal/Depot</div>
+        <div class="sc-sub">Lucknow POL Terminal</div>
+      </div>
+      <div class="sc-arrow">→</div>
+      <div class="sc-step">
+        <div class="sc-icon">🚛</div>
+        <div class="sc-title">Tanker Fleet</div>
+        <div class="sc-sub">Road distribution</div>
+      </div>
+      <div class="sc-arrow">→</div>
+      <div class="sc-step">
+        <div class="sc-icon">⛽</div>
+        <div class="sc-title">Retail Outlet</div>
+        <div class="sc-sub">5,000+ UP stations</div>
+      </div>
+      <div class="sc-arrow">→</div>
+      <div class="sc-step">
+        <div class="sc-icon">🚗</div>
+        <div class="sc-title">Consumer</div>
+        <div class="sc-sub">End user</div>
+      </div>
+    </div>
+
+    <div class="grid-2 reveal" style="margin-top:2rem;">
+      <div class="chart-wrapper">
+        <div class="chart-title">Product-wise Volume Distribution (UP)</div>
+        <div class="chart-subtitle">Approximate share of petroleum product volumes in Uttar Pradesh</div>
+        <canvas id="productChart"></canvas>
+      </div>
+      <div class="card">
+        <h3 style="color:var(--iocl-orange);margin-bottom:1.2rem;">📦 Products Managed (Lucknow)</h3>
+        <table class="data-table">
+          <thead><tr><th>Product</th><th>Grade</th><th>Primary Use</th></tr></thead>
+          <tbody>
+            <tr><td>Petrol (MS)</td><td>BS-VI, E20</td><td>Personal &amp; commercial vehicles</td></tr>
+            <tr><td>Diesel (HSD)</td><td>BS-VI ULSD</td><td>Transport, agriculture, industry</td></tr>
+            <tr><td>ATF</td><td>Jet A-1</td><td>Lucknow Airport aviation</td></tr>
+            <tr><td>LPG (Indane)</td><td>Commercial &amp; Domestic</td><td>Cooking, heating</td></tr>
+            <tr><td>Kerosene (SKO)</td><td>PDS</td><td>Public distribution system</td></tr>
+            <tr><td>Servo Lubricants</td><td>100+ grades</td><td>Automotive, industrial, marine</td></tr>
+            <tr><td>Bitumen</td><td>VG-10/VG-30</td><td>Road construction</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="highlight-box reveal" style="margin-top:2rem;">
+      <h4 style="color:var(--iocl-orange);margin-bottom:0.8rem;">🔌 Key Infrastructure — Lucknow &amp; UP</h4>
+      <div class="grid-3">
+        <div>
+          <strong>Lucknow Terminal</strong><br/>
+          <span style="color:var(--text-secondary);font-size:0.85rem;">Primary POL storage facility in Lucknow serving as a buffer between pipelines and the retail network. Handles MS, HSD, ATF.</span>
+        </div>
+        <div>
+          <strong>Mathura–Tundla Pipeline</strong><br/>
+          <span style="color:var(--text-secondary);font-size:0.85rem;">Key pipeline artery supplying refined products from Mathura Refinery to storage points across western and central UP.</span>
+        </div>
+        <div>
+          <strong>Kandla–Gorakhpur LPG Pipeline</strong><br/>
+          <span style="color:var(--text-secondary);font-size:0.85rem;">1,100+ km pipeline through UP significantly reducing road transport for LPG, lowering costs and carbon footprint.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-sep"></div>
+
+<!-- ═══════════════════════ SECTION 5: LPG ═══════════════════════ -->
+<section id="lpg">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Section 05</div>
+      <h2 class="section-title">LPG Operations — <span>Indane</span></h2>
+      <div class="divider"></div>
+      <p class="section-desc">The Indane brand serves approximately 15 lakh households in Lucknow alone through a sophisticated, QR-code-enabled supply chain from pipeline to doorstep.</p>
+    </div>
+
+    <div class="grid-4 reveal">
+      <div class="stat-card">
+        <div class="stat-icon">🏠</div>
+        <div class="stat-num">15L</div>
+        <div class="stat-label">Domestic Consumers</div>
+        <div class="stat-sub">In Lucknow city</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">🏪</div>
+        <div class="stat-num">100+</div>
+        <div class="stat-label">Indane Distributors</div>
+        <div class="stat-sub">Across Lucknow</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">🏭</div>
+        <div class="stat-num">1</div>
+        <div class="stat-label">Bottling Plant</div>
+        <div class="stat-sub">Arjunganj, Lucknow</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">📱</div>
+        <div class="stat-num">1906</div>
+        <div class="stat-label">Emergency Helpline</div>
+        <div class="stat-sub">LPG Safety &amp; Emergencies</div>
+      </div>
+    </div>
+
+    <div class="grid-2 reveal" style="margin-top:2rem;">
+      <div class="img-card">
+        <img src="C:/Users/ABHI/.gemini/antigravity/brain/3675975c-206a-4fcd-8303-83842791a0fe/indane_bottling_plant_1779632189625.png" alt="Indane LPG Bottling Plant Lucknow"/>
+        <div class="img-caption">
+          Indane LPG Bottling Plant — Arjunganj, Lucknow
+          <small>Automated filling lines with QR-coded cylinder tracking and safety systems</small>
+        </div>
+      </div>
+      <div class="card">
+        <h3 style="color:var(--iocl-orange);margin-bottom:1.2rem;">🔵 LPG Supply Chain — Lucknow</h3>
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-label">Stage 1</div>
+            <div class="tl-title">Sourcing &amp; Long-Haul Transport</div>
+            <div class="tl-desc">LPG from Mathura Refinery / Coastal Terminals via Kandla–Gorakhpur Pipeline or rail tankers to Lucknow region</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-label">Stage 2</div>
+            <div class="tl-title">Bottling Plant (Arjunganj)</div>
+            <div class="tl-desc">Automated filling → Cylinder testing → Leak detection → QR code sealing → Safety certification</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-label">Stage 3</div>
+            <div class="tl-title">Distributor Network</div>
+            <div class="tl-desc">100+ Indane distributors across Lucknow receive cylinders via trucks for local storage</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-label">Stage 4</div>
+            <div class="tl-title">Consumer Delivery</div>
+            <div class="tl-desc">Booking via IndianOil ONE App / WhatsApp / IVRS → Door-step delivery by distribution agents</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-2 reveal" style="margin-top:2rem;">
+      <div class="card">
+        <h3 style="color:var(--iocl-orange);margin-bottom:1.2rem;">🏛️ Government Schemes Administered</h3>
+        <table class="data-table">
+          <thead><tr><th>Scheme</th><th>Benefit</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>PMUY (Ujjwala Yojana)</td><td>Free LPG connection to BPL households</td><td><span class="badge badge-green">Active</span></td></tr>
+            <tr><td>PAHAL (DBTL)</td><td>LPG subsidy directly to bank accounts</td><td><span class="badge badge-green">Active</span></td></tr>
+            <tr><td>Give It Up Campaign</td><td>Voluntary subsidy surrender by affluent</td><td><span class="badge badge-blue">Ongoing</span></td></tr>
+            <tr><td>Ujjwala 2.0</td><td>Expanded coverage, migrant workers</td><td><span class="badge badge-green">Active</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="chart-wrapper">
+        <div class="chart-title">LPG Consumer Segment Distribution — Lucknow</div>
+        <div class="chart-subtitle">Breakdown of Indane LPG consumer types</div>
+        <canvas id="lpgChart"></canvas>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-sep"></div>
+
+<!-- ═══════════════════════ SECTION 6: NETWORK ═══════════════════════ -->
+<section id="network">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Section 06</div>
+      <h2 class="section-title">Retail Network &amp; <span>Infrastructure</span></h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="grid-2 reveal">
+      <div class="chart-wrapper">
+        <div class="chart-title">IOCL National vs UP Retail Network</div>
+        <div class="chart-subtitle">Number of retail outlets (fuel stations)</div>
+        <canvas id="networkChart"></canvas>
+      </div>
+      <div class="chart-wrapper">
+        <div class="chart-title">Competitor Market Share — Fuel Retail (India)</div>
+        <div class="chart-subtitle">Market share by OMC — FY 2024–25</div>
+        <canvas id="marketChart"></canvas>
+      </div>
+    </div>
+
+    <div class="card reveal" style="margin-top:2rem;">
+      <h3 style="color:var(--iocl-orange);margin-bottom:1.2rem;">⛽ Modern Outlet Features — Lucknow</h3>
+      <div class="grid-3">
+        <div>
+          <h4 style="margin-bottom:0.8rem;">🔋 Fuel Services</h4>
+          <ul style="color:var(--text-secondary);font-size:0.85rem;padding-left:1.2rem;line-height:2;">
+            <li>BS-VI Petrol (including E20 blend)</li>
+            <li>BS-VI ULSD Diesel</li>
+            <li>CNG at select locations</li>
+            <li>Servo lubricants &amp; top-ups</li>
+          </ul>
+        </div>
+        <div>
+          <h4 style="margin-bottom:0.8rem;">⚡ Modern Additions</h4>
+          <ul style="color:var(--text-secondary);font-size:0.85rem;padding-left:1.2rem;line-height:2;">
+            <li>EV Charging (30kW / 60kW / 120kW)</li>
+            <li>IndianOil e-Charge app integration</li>
+            <li>Solar canopy panels</li>
+            <li>Digital payment (UPI, Cards)</li>
+          </ul>
+        </div>
+        <div>
+          <h4 style="margin-bottom:0.8rem;">🛒 Non-Fuel Retail (NFR)</h4>
+          <ul style="color:var(--text-secondary);font-size:0.85rem;padding-left:1.2rem;line-height:2;">
+            <li>Café Coffee Day outlets</li>
+            <li>ATMs (multiple banks)</li>
+            <li>Air-fill &amp; tyre services</li>
+            <li>Convenience stores</li>
+            <li>Medical kiosks (highway outlets)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-2 reveal" style="margin-top:2rem;">
+      <div class="img-card">
+        <img src="C:/Users/ABHI/.gemini/antigravity/brain/3675975c-206a-4fcd-8303-83842791a0fe/iocl_petrol_station_1779632174378.png" alt="Modern IOCL Petrol Station Lucknow"/>
+        <div class="img-caption">
+          Modern IndianOil Retail Outlet — Lucknow
+          <small>Premium fuel station with EV charging, brightly lit canopy, and digital payment systems</small>
+        </div>
+      </div>
+      <div class="img-card">
+        <img src="C:/Users/ABHI/.gemini/antigravity/brain/3675975c-206a-4fcd-8303-83842791a0fe/iocl_ev_charging_1779632204870.png" alt="IOCL EV Charging Station"/>
+        <div class="img-caption">
+          IndianOil EV Charging Hub — Uttar Pradesh
+          <small>Multi-speed EV chargers (30kW–120kW) at fuel stations, powered by solar energy</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-sep"></div>
+
+<!-- ═══════════════════════ SECTION 7: FINANCIALS ═══════════════════════ -->
+<section id="financials">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Section 07</div>
+      <h2 class="section-title">Financial <span>Performance</span></h2>
+      <div class="divider"></div>
+      <p class="section-desc">IOCL is India's #1 company by revenue. While state-level figures are not separately published, national data highlights the scale in which Lucknow's UP operations contribute.</p>
+    </div>
+
+    <div class="grid-4 reveal">
+      <div class="stat-card">
+        <div class="stat-icon">💹</div>
+        <div class="stat-num">₹8.45L Cr</div>
+        <div class="stat-label">Revenue FY 2024–25</div>
+        <div class="stat-sub">Total from operations</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">📊</div>
+        <div class="stat-num">41.52%</div>
+        <div class="stat-label">Market Share</div>
+        <div class="stat-sub">Petroleum products (ex-LNG)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">💡</div>
+        <div class="stat-num">~8%</div>
+        <div class="stat-label">UP Share of Network</div>
+        <div class="stat-sub">Of total retail outlets</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">🏆</div>
+        <div class="stat-num">#57</div>
+        <div class="stat-label">Fortune Global 500</div>
+        <div class="stat-sub">Ranked by revenue 2024</div>
+      </div>
+    </div>
+
+    <div class="grid-2 reveal" style="margin-top:2rem;">
+      <div class="chart-wrapper">
+        <div class="chart-title">IOCL Revenue Trend (FY 2020–25)</div>
+        <div class="chart-subtitle">Annual revenue from operations (₹ Lakh Crore)</div>
+        <canvas id="revenueChart"></canvas>
+      </div>
+      <div class="chart-wrapper">
+        <div class="chart-title">IOCL Profit After Tax (FY 2020–25)</div>
+        <div class="chart-subtitle">Net profit trend (₹ Thousand Crore)</div>
+        <canvas id="profitChart"></canvas>
+      </div>
+    </div>
+
+    <div class="card reveal" style="margin-top:2rem;">
+      <h3 style="color:var(--iocl-orange);margin-bottom:1.2rem;">📋 Key Financial Metrics — IOCL (FY 2024–25)</h3>
+      <table class="data-table">
+        <thead><tr><th>Metric</th><th>Value</th><th>Remarks</th></tr></thead>
+        <tbody>
+          <tr><td>Revenue from Operations</td><td>₹8,45,513 Crore</td><td>India's largest company by revenue</td></tr>
+          <tr><td>Gross Refining Margin (GRM)</td><td>~$8–10/barrel</td><td>Combined refineries average</td></tr>
+          <tr><td>Total Market Sales (Volume)</td><td>~100 MMT</td><td>Million Metric Tonnes nationally</td></tr>
+          <tr><td>Petroleum Market Share</td><td>41.52%</td><td>Largest among IOCL, BPCL, HPCL</td></tr>
+          <tr><td>Capital Expenditure (FY25)</td><td>~₹30,000 Crore</td><td>Refinery expansion + green energy</td></tr>
+          <tr><td>Dividend Paid</td><td>₹9.50/share</td><td>FY 2024–25</td></tr>
+          <tr><td>Retail Outlet Count</td><td>40,221</td><td>Largest network in India</td></tr>
+          <tr><td>UP Estimated Revenue Share</td><td>~6–8%</td><td>Estimated (state data not published)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<div class="section-sep"></div>
+
+<!-- ═══════════════════════ SECTION 8: DIGITAL ═══════════════════════ -->
+<section id="digital">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Section 08</div>
+      <h2 class="section-title">Digital <span>Transformation</span></h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="grid-3 reveal">
+      <div class="card" style="border-color:rgba(41,121,255,0.3)">
+        <div style="font-size:2rem;margin-bottom:0.8rem;">📱</div>
+        <h4 style="color:#448aff;margin-bottom:0.5rem;">IndianOil ONE App</h4>
+        <p style="font-size:0.85rem;color:var(--text-secondary);">Single super-app for all consumer interactions — LPG booking, outlet locator, fuel price alerts, XTRAREWARDS loyalty points, digital payments, and customer support.</p>
+        <div style="margin-top:1rem;display:flex;flex-wrap:wrap;gap:0.4rem;">
+          <span class="badge badge-blue">LPG Booking</span>
+          <span class="badge badge-blue">XTRAREWARDS</span>
+          <span class="badge badge-blue">Outlet Locator</span>
+        </div>
+      </div>
+      <div class="card" style="border-color:rgba(0,200,83,0.3)">
+        <div style="font-size:2rem;margin-bottom:0.8rem;">⚡</div>
+        <h4 style="color:#00c853;margin-bottom:0.5rem;">IndianOil e-Charge App</h4>
+        <p style="font-size:0.85rem;color:var(--text-secondary);">Dedicated EV charging platform to find, book, and pay for EV charging at IndianOil stations. Covers 30kW, 60kW, and 120kW chargers across UP and India.</p>
+        <div style="margin-top:1rem;display:flex;flex-wrap:wrap;gap:0.4rem;">
+          <span class="badge badge-green">EV Charging</span>
+          <span class="badge badge-green">Real-time Status</span>
+          <span class="badge badge-green">Digital Payment</span>
+        </div>
+      </div>
+      <div class="card" style="border-color:rgba(124,77,255,0.3)">
+        <div style="font-size:2rem;margin-bottom:0.8rem;">🤖</div>
+        <h4 style="color:#b388ff;margin-bottom:0.5rem;">AI/ML Operations</h4>
+        <p style="font-size:0.85rem;color:var(--text-secondary);">Predictive maintenance using AI for pipeline and refinery assets. Demand forecasting for inventory management at depots. Anomaly detection for quality monitoring.</p>
+        <div style="margin-top:1rem;display:flex;flex-wrap:wrap;gap:0.4rem;">
+          <span class="badge badge-blue">Predictive Maintenance</span>
+          <span class="badge badge-blue">Demand Forecast</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-2 reveal" style="margin-top:2rem;">
+      <div class="card">
+        <h3 style="color:var(--iocl-orange);margin-bottom:1.2rem;">🔄 Operational Technology Deployed</h3>
+        <table class="data-table">
+          <thead><tr><th>Technology</th><th>Application</th><th>Impact</th></tr></thead>
+          <tbody>
+            <tr><td>QR-Code Cylinder Tracking</td><td>LPG supply chain</td><td>Prevents diversion, full traceability</td></tr>
+            <tr><td>Automated Bottling Lines</td><td>Arjunganj Plant</td><td>Faster, safer filling &amp; sealing</td></tr>
+            <tr><td>SCADA Systems</td><td>Pipeline monitoring</td><td>Real-time flow &amp; leak detection</td></tr>
+            <tr><td>Digital Dealer Portal</td><td>Retail management</td><td>Paperless compliance &amp; ordering</td></tr>
+            <tr><td>Tank Automation (ATG)</td><td>Retail outlets</td><td>Live inventory, dip-less measurement</td></tr>
+            <tr><td>Fleet GPS Tracking</td><td>Tanker logistics</td><td>Real-time vehicle monitoring</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="chart-wrapper">
+        <div class="chart-title">EV Charging Expansion — UP (2022–2026)</div>
+        <div class="chart-subtitle">Cumulative EV charging stations deployed in Uttar Pradesh</div>
+        <canvas id="evChart"></canvas>
+      </div>
+    </div>
+
+    <div class="highlight-box blue reveal" style="margin-top:2rem;">
+      <h4 style="color:#448aff;margin-bottom:0.8rem;">📞 Digital Consumer Touchpoints</h4>
+      <div class="grid-4">
+        <div><strong>1800-2333-555</strong><br/><span style="color:var(--text-muted);font-size:0.8rem;">Toll-Free General Helpline</span></div>
+        <div><strong>1906</strong><br/><span style="color:var(--text-muted);font-size:0.8rem;">LPG Emergency Helpline</span></div>
+        <div><strong>WhatsApp Booking</strong><br/><span style="color:var(--text-muted);font-size:0.8rem;">LPG refill via WhatsApp</span></div>
+        <div><strong>IVRS System</strong><br/><span style="color:var(--text-muted);font-size:0.8rem;">Automated LPG booking via call</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-sep"></div>
+
+<!-- ═══════════════════════ SECTION 9: GREEN ENERGY ═══════════════════════ -->
+<section id="green">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Section 09</div>
+      <h2 class="section-title">Green Energy &amp; <span>Sustainability</span></h2>
+      <div class="divider"></div>
+      <p class="section-desc">IOCL has pledged Net-Zero operational emissions by 2046. Lucknow and UP are front-line regions for several of these green initiatives.</p>
+    </div>
+
+    <div class="highlight-box green reveal">
+      <h4 style="color:#00c853;margin-bottom:0.5rem;">🌿 IOCL Net-Zero Commitment: 2046</h4>
+      <p style="color:var(--text-secondary);font-size:0.9rem;">IOCL is one of the first Indian PSUs with a formal net-zero operational carbon emission target, backed by investments in renewables, green hydrogen, and alternative fuels.</p>
+    </div>
+
+    <div class="grid-2 reveal" style="margin-top:2rem;">
+      <div class="chart-wrapper">
+        <div class="chart-title">Ethanol Blending Progress (Petrol)</div>
+        <div class="chart-subtitle">India's ethanol blending % in petrol over years — UP key sugarcane contributor</div>
+        <canvas id="ethanolChart"></canvas>
+      </div>
+      <div class="card">
+        <h3 style="color:#00c853;margin-bottom:1.2rem;">🌱 Green Initiatives — UP / Lucknow</h3>
+        <div class="progress-item">
+          <div class="progress-header">
+            <span class="progress-label">Ethanol Blending (E20)</span>
+            <span class="progress-val">20%</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" style="width:100%;background:linear-gradient(90deg,#00c853,#69f0ae)"></div></div>
+        </div>
+        <div class="progress-item">
+          <div class="progress-header">
+            <span class="progress-label">EV Charging Stations (UP Target)</span>
+            <span class="progress-val">470+ Applied</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" style="width:70%;background:linear-gradient(90deg,#2979ff,#82b1ff)"></div></div>
+        </div>
+        <div class="progress-item">
+          <div class="progress-header">
+            <span class="progress-label">CBG Stations Rollout</span>
+            <span class="progress-val">Expanding</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" style="width:45%;background:linear-gradient(90deg,#ff6d00,#ffab40)"></div></div>
+        </div>
+        <div class="progress-item">
+          <div class="progress-header">
+            <span class="progress-label">Rooftop Solar (Terra Clean)</span>
+            <span class="progress-val">Rolling Out</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" style="width:35%;background:linear-gradient(90deg,#fbc02d,#fff176)"></div></div>
+        </div>
+        <div class="progress-item">
+          <div class="progress-header">
+            <span class="progress-label">Green Hydrogen Pilots</span>
+            <span class="progress-val">R&amp;D Phase</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" style="width:20%;background:linear-gradient(90deg,#7c4dff,#b388ff)"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-3 reveal" style="margin-top:2rem;">
+      <div class="card" style="border-color:rgba(0,200,83,0.3)">
+        <div style="font-size:2rem;margin-bottom:0.8rem;">🌾</div>
+        <h4 style="color:#00c853;">Ethanol Blending (E20)</h4>
+        <p style="color:var(--text-secondary);font-size:0.85rem;margin-top:0.5rem;">UP is India's top sugarcane producer, supplying ethanol feedstock. E20 (20% ethanol) in petrol reduces crude import dependency and lowers vehicular emissions significantly.</p>
+      </div>
+      <div class="card" style="border-color:rgba(0,200,83,0.3)">
+        <div style="font-size:2rem;margin-bottom:0.8rem;">🌬️</div>
+        <h4 style="color:#00c853;">Compressed Bio-Gas (CBG)</h4>
+        <p style="color:var(--text-secondary);font-size:0.85rem;margin-top:0.5rem;">CBG stations being set up along major UP highways using agri-waste (paddy straw, sugarcane bagasse). Provides circular economy benefits for farmers and cleaner fuel for transport.</p>
+      </div>
+      <div class="card" style="border-color:rgba(0,200,83,0.3)">
+        <div style="font-size:2rem;margin-bottom:0.8rem;">💧</div>
+        <h4 style="color:#00c853;">Green Hydrogen</h4>
+        <p style="color:var(--text-secondary);font-size:0.85rem;margin-top:0.5rem;">Pilot green hydrogen plant at Panipat Refinery. Future applications include hydrogen-powered heavy transport on the Delhi–Lucknow freight corridor and industrial decarbonisation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-sep"></div>
+
+<!-- ═══════════════════════ SECTION 10: CSR ═══════════════════════ -->
+<section id="csr">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Section 10</div>
+      <h2 class="section-title">Corporate Social <span>Responsibility</span></h2>
+      <div class="divider"></div>
+      <p class="section-desc">IOCL's CSR footprint in Lucknow and UP spans healthcare, education, skill development, and environmental sustainability — impacting millions of lives.</p>
+    </div>
+
+    <div class="grid-2 reveal">
+      <div class="chart-wrapper">
+        <div class="chart-title">CSR Budget Allocation — FY 2024–25</div>
+        <div class="chart-subtitle">IOCL's CSR expenditure by category (National)</div>
+        <canvas id="csrChart"></canvas>
+      </div>
+      <div class="img-card">
+        <img src="C:/Users/ABHI/.gemini/antigravity/brain/3675975c-206a-4fcd-8303-83842791a0fe/iocl_csr_activities_1779632233269.png" alt="IOCL CSR Activities UP"/>
+        <div class="img-caption">
+          IOCL CSR Activities — Uttar Pradesh
+          <small>Healthcare, education, and skill development programs across the state</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-3 reveal" style="margin-top:2rem;">
+      <div class="card">
+        <div style="font-size:2rem;margin-bottom:0.8rem;">🏥</div>
+        <h4 style="color:var(--iocl-orange);margin-bottom:0.5rem;">Healthcare Initiatives</h4>
+        <ul style="color:var(--text-secondary);font-size:0.85rem;padding-left:1.2rem;line-height:2;">
+          <li><strong>TB Elimination:</strong> GeneXpert machines &amp; handheld X-rays for UP govt hospitals</li>
+          <li><strong>Cancer Care:</strong> LINAC, PET-CT equipment funding at cancer institutes</li>
+          <li><strong>Renal Care:</strong> Hemodialysis machines in UP Health Dept.</li>
+          <li><strong>Mobile Health Units:</strong> Outreach to rural areas</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div style="font-size:2rem;margin-bottom:0.8rem;">📚</div>
+        <h4 style="color:var(--iocl-orange);margin-bottom:0.5rem;">Education &amp; Skills</h4>
+        <ul style="color:var(--text-secondary);font-size:0.85rem;padding-left:1.2rem;line-height:2;">
+          <li><strong>IndianOil Vidushi:</strong> Skill development for women &amp; youth in UP</li>
+          <li><strong>Scholarships:</strong> Meritorious students from EWS backgrounds</li>
+          <li><strong>PM Internship:</strong> 63% of CSR budget (FY25) includes this</li>
+          <li><strong>Digital Literacy:</strong> Computer labs in UP schools</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div style="font-size:2rem;margin-bottom:0.8rem;">🌳</div>
+        <h4 style="color:var(--iocl-orange);margin-bottom:0.5rem;">Environment &amp; Community</h4>
+        <ul style="color:var(--text-secondary);font-size:0.85rem;padding-left:1.2rem;line-height:2;">
+          <li><strong>Swachh Bharat:</strong> Toilets in public spaces &amp; UP schools</li>
+          <li><strong>Tree Plantation:</strong> Green drives near depots &amp; offices</li>
+          <li><strong>Drinking Water:</strong> Water purifiers in rural UP villages</li>
+          <li><strong>Disaster Relief:</strong> Aid during floods &amp; emergencies in UP</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-sep"></div>
+
+<!-- ═══════════════════════ SECTION 11: CHALLENGES ═══════════════════════ -->
+<section id="challenges">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Section 11</div>
+      <h2 class="section-title">Challenges &amp; <span>Strategic Outlook</span></h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="grid-2 reveal">
+      <div>
+        <h3 style="margin-bottom:1.5rem;color:var(--text-primary);">⚠️ Current Challenges</h3>
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-dot" style="background:var(--iocl-red)"></div>
+            <div class="tl-label" style="color:var(--iocl-red)">Challenge 1</div>
+            <div class="tl-title">Energy Transition Pressure</div>
+            <div class="tl-desc">Rising EV adoption requires repurposing traditional fuel stations into integrated mobility hubs while managing existing assets.</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot" style="background:var(--iocl-red)"></div>
+            <div class="tl-label" style="color:var(--iocl-red)">Challenge 2</div>
+            <div class="tl-title">Price Volatility &amp; Subsidy Management</div>
+            <div class="tl-desc">Global crude price fluctuations impact margins. Managing LPG subsidies for 15 lakh+ Lucknow consumers under DBT scheme requires robust systems.</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot" style="background:var(--iocl-red)"></div>
+            <div class="tl-label" style="color:var(--iocl-red)">Challenge 3</div>
+            <div class="tl-title">Private Sector Competition</div>
+            <div class="tl-desc">Reliance-BP and Nayara Energy expanding aggressively in urban UP markets with premium offerings targeting high-value consumers.</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot" style="background:var(--iocl-red)"></div>
+            <div class="tl-label" style="color:var(--iocl-red)">Challenge 4</div>
+            <div class="tl-title">Fuel Adulteration</div>
+            <div class="tl-desc">Monitoring quality across 5,000+ UP outlets demands continuous vigilance, especially in semi-urban and rural areas.</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot" style="background:var(--iocl-red)"></div>
+            <div class="tl-label" style="color:var(--iocl-red)">Challenge 5</div>
+            <div class="tl-title">Rural Last-Mile Connectivity</div>
+            <div class="tl-desc">Ensuring consistent LPG and fuel supply to remote UP districts with poor road infrastructure remains operationally complex.</div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h3 style="margin-bottom:1.5rem;color:var(--text-primary);">🚀 Strategic Outlook (2025–2030)</h3>
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-dot" style="background:var(--accent-green)"></div>
+            <div class="tl-label" style="color:var(--accent-green)">Initiative 1</div>
+            <div class="tl-title">Integrated Mobility Hubs</div>
+            <div class="tl-desc">Transform petrol stations into full-service energy hubs offering petrol, diesel, CNG, CBG, EV charging, and future hydrogen fuelling at single locations.</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot" style="background:var(--accent-green)"></div>
+            <div class="tl-label" style="color:var(--accent-green)">Initiative 2</div>
+            <div class="tl-title">Highway Infrastructure Expansion</div>
+            <div class="tl-desc">Premium outlet upgrades on NH-9 (Lucknow–Delhi), NH-27, and Lucknow–Agra Expressway with full NFR amenities to capture transit market.</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot" style="background:var(--accent-green)"></div>
+            <div class="tl-label" style="color:var(--accent-green)">Initiative 3</div>
+            <div class="tl-title">Smart Supply Chain</div>
+            <div class="tl-desc">IoT sensors, AI demand forecasting, and blockchain-based cylinder tracking to optimise logistics and eliminate inefficiencies across UP.</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot" style="background:var(--accent-green)"></div>
+            <div class="tl-label" style="color:var(--accent-green)">Initiative 4</div>
+            <div class="tl-title">PMUY 2.0 &amp; Ujjwala Expansion</div>
+            <div class="tl-desc">Continued onboarding of rural and migrant consumers under Ujjwala 2.0 to expand Indane's reach across underserved UP districts.</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot" style="background:var(--accent-green)"></div>
+            <div class="tl-label" style="color:var(--accent-green)">Initiative 5</div>
+            <div class="tl-title">Green Hydrogen Corridor</div>
+            <div class="tl-desc">Explore H2 fuelling along the Delhi–Lucknow–Varanasi freight corridor for heavy-duty transport decarbonisation by 2028–30.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-sep"></div>
+
+<!-- ═══════════════════════ SECTION 12: CONTACT ═══════════════════════ -->
+<section id="contact">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Section 12</div>
+      <h2 class="section-title">Contact &amp; <span>Directory</span></h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="grid-2 reveal">
+      <div class="card" style="border-color:rgba(211,47,47,0.3)">
+        <h3 style="color:var(--iocl-orange);margin-bottom:1.2rem;">📍 UP State Office</h3>
+        <p style="font-size:0.95rem;line-height:1.8;">
+          <strong>IndianOil Bhavan</strong><br/>
+          TC-39/V, Vibhuti Khand<br/>
+          Gomti Nagar, Lucknow – 226010<br/>
+          Uttar Pradesh, India
+        </p>
+        <div class="highlight-box" style="margin-top:1rem;">
+          <strong>🌐 Website:</strong> <a href="https://www.iocl.com" style="color:var(--iocl-orange);">www.iocl.com</a>
+        </div>
+      </div>
+      <div class="card" style="border-color:rgba(245,124,0,0.3)">
+        <h3 style="color:var(--iocl-orange);margin-bottom:1.2rem;">📍 Lucknow Divisional Office</h3>
+        <p style="font-size:0.95rem;line-height:1.8;">
+          <strong>Kapoorthala Complex</strong><br/>
+          Sector-F, Aliganj<br/>
+          Lucknow, Uttar Pradesh<br/>
+          India
+        </p>
+        <div class="highlight-box" style="margin-top:1rem;">
+          <strong>📧 Official Correspondence:</strong> Via State Office
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-4 reveal" style="margin-top:2rem;">
+      <div class="stat-card">
+        <div class="stat-icon">📞</div>
+        <div class="stat-num" style="font-size:1.5rem;">1800-2333-555</div>
+        <div class="stat-label">General Helpline</div>
+        <div class="stat-sub">Toll-Free, All Days</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">🆘</div>
+        <div class="stat-num" style="font-size:2rem;">1906</div>
+        <div class="stat-label">LPG Emergency</div>
+        <div class="stat-sub">24×7 Safety Helpline</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">📱</div>
+        <div class="stat-num" style="font-size:1.2rem;">IndianOil ONE</div>
+        <div class="stat-label">Mobile App</div>
+        <div class="stat-sub">Android &amp; iOS</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">💬</div>
+        <div class="stat-num" style="font-size:1.2rem;">WhatsApp</div>
+        <div class="stat-label">LPG Booking</div>
+        <div class="stat-sub">Chat-based service</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+<footer>
+  <div class="brand">⛽ IOCL Lucknow — Operations Report 2025–26</div>
+  <p style="margin-top:0.5rem;">Prepared by Antigravity AI Research Assistant &nbsp;|&nbsp; May 24, 2026</p>
+  <p style="margin-top:0.3rem;">Sources: IOCL Annual Report 2024–25, iocl.com, Ministry of Petroleum &amp; Natural Gas, GoI, and public domain data.</p>
+  <p style="margin-top:0.8rem;font-size:0.75rem;color:#3a4a5a;">Disclaimer: This report is for informational purposes only. Financial figures are national-level unless stated. State-specific breakdowns not separately published by IOCL. Data accurate as of May 2026.</p>
+</footer>
+
+<!-- ═══════════════════════ SCRIPTS ═══════════════════════ -->
+<script>
+  // ─── CHART DEFAULTS ───────────────────────────────────────
+  Chart.defaults.color = '#b0b8c4';
+  Chart.defaults.font.family = 'Inter, sans-serif';
+
+  const gridColor = 'rgba(255,255,255,0.06)';
+  const orangeGrad = ['rgba(245,124,0,0.85)', 'rgba(251,192,45,0.85)'];
+
+  // ─── 1. SEGMENT PIE ───────────────────────────────────────
+  new Chart(document.getElementById('segmentChart'), {
+    type: 'doughnut',
+    data: {
+      labels: ['Petroleum Marketing', 'Refining', 'Pipelines', 'Petrochemicals', 'Gas & Others'],
+      datasets: [{
+        data: [55, 28, 8, 6, 3],
+        backgroundColor: ['#d32f2f','#f57c00','#fbc02d','#388e3c','#1976d2'],
+        borderColor: '#16213e', borderWidth: 3
+      }]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: true,
+      cutout: '65%',
+      plugins: {
+        legend: { position: 'right', labels: { padding: 14, font: { size: 11 } } },
+        tooltip: { callbacks: { label: ctx => ` ${ctx.label}: ${ctx.raw}%` } }
+      }
+    }
+  });
+
+  // ─── 2. PRODUCT VOLUME PIE ────────────────────────────────
+  new Chart(document.getElementById('productChart'), {
+    type: 'doughnut',
+    data: {
+      labels: ['Diesel (HSD)', 'Petrol (MS)', 'LPG', 'ATF', 'Lubricants', 'Others'],
+      datasets: [{
+        data: [48, 22, 18, 5, 4, 3],
+        backgroundColor: ['#f57c00','#d32f2f','#1976d2','#7b1fa2','#388e3c','#fbc02d'],
+        borderColor: '#16213e', borderWidth: 3
+      }]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: true,
+      cutout: '60%',
+      plugins: {
+        legend: { position: 'right', labels: { padding: 12, font: { size: 11 } } },
+        tooltip: { callbacks: { label: ctx => ` ${ctx.label}: ${ctx.raw}%` } }
+      }
+    }
+  });
+
+  // ─── 3. LPG CONSUMER PIE ─────────────────────────────────
+  new Chart(document.getElementById('lpgChart'), {
+    type: 'pie',
+    data: {
+      labels: ['Domestic (General)', 'PMUY (Ujjwala)', 'Commercial', 'Industrial'],
+      datasets: [{
+        data: [55, 30, 10, 5],
+        backgroundColor: ['#1976d2','#388e3c','#f57c00','#d32f2f'],
+        borderColor: '#16213e', borderWidth: 3
+      }]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: true,
+      plugins: {
+        legend: { position: 'bottom', labels: { padding: 12, font: { size: 11 } } },
+        tooltip: { callbacks: { label: ctx => ` ${ctx.label}: ${ctx.raw}%` } }
+      }
+    }
+  });
+
+  // ─── 4. NETWORK BAR ───────────────────────────────────────
+  new Chart(document.getElementById('networkChart'), {
+    type: 'bar',
+    data: {
+      labels: ['IOCL (India)', 'IOCL (UP)', 'IOCL (Lucknow est.)', 'BPCL (India)', 'HPCL (India)'],
+      datasets: [{
+        label: 'Retail Outlets',
+        data: [40221, 5000, 350, 21000, 20000],
+        backgroundColor: ['#f57c00','#d32f2f','#fbc02d','#1976d2','#388e3c'],
+        borderRadius: 8, borderSkipped: false
+      }]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: true,
+      plugins: { legend: { display: false } },
+      scales: {
+        x: { grid: { color: gridColor }, ticks: { font: { size: 10 } } },
+        y: { grid: { color: gridColor }, beginAtZero: true }
+      }
+    }
+  });
+
+  // ─── 5. MARKET SHARE HORIZONTAL BAR ──────────────────────
+  new Chart(document.getElementById('marketChart'), {
+    type: 'bar',
+    data: {
+      labels: ['IOCL', 'BPCL', 'HPCL', 'Private (Reliance-BP, Nayara)'],
+      datasets: [{
+        label: 'Market Share %',
+        data: [41.52, 24.5, 22.3, 11.68],
+        backgroundColor: ['#f57c00','#1976d2','#388e3c','#7b1fa2'],
+        borderRadius: 8, borderSkipped: false
+      }]
+    },
+    options: {
+      indexAxis: 'y',
+      responsive: true, maintainAspectRatio: true,
+      plugins: { legend: { display: false } },
+      scales: {
+        x: { grid: { color: gridColor }, max: 50, ticks: { callback: v => v + '%' } },
+        y: { grid: { color: gridColor } }
+      }
+    }
+  });
+
+  // ─── 6. REVENUE TREND ─────────────────────────────────────
+  new Chart(document.getElementById('revenueChart'), {
+    type: 'line',
+    data: {
+      labels: ['FY20', 'FY21', 'FY22', 'FY23', 'FY24', 'FY25'],
+      datasets: [{
+        label: 'Revenue (₹ Lakh Crore)',
+        data: [5.66, 4.73, 6.27, 8.59, 8.83, 8.45],
+        borderColor: '#f57c00', backgroundColor: 'rgba(245,124,0,0.12)',
+        borderWidth: 3, pointRadius: 6, pointBackgroundColor: '#f57c00',
+        fill: true, tension: 0.4
+      }]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: true,
+      plugins: { legend: { display: false } },
+      scales: {
+        x: { grid: { color: gridColor } },
+        y: { grid: { color: gridColor }, ticks: { callback: v => '₹' + v + 'L Cr' } }
+      }
+    }
+  });
+
+  // ─── 7. PROFIT TREND ─────────────────────────────────────
+  new Chart(document.getElementById('profitChart'), {
+    type: 'bar',
+    data: {
+      labels: ['FY20', 'FY21', 'FY22', 'FY23', 'FY24', 'FY25'],
+      datasets: [{
+        label: 'PAT (₹ Thousand Crore)',
+        data: [1.49, 2.17, 0.83, -2.15, 9.94, 6.12],
+        backgroundColor: ctx => ctx.raw < 0 ? 'rgba(211,47,47,0.7)' : 'rgba(245,124,0,0.7)',
+        borderRadius: 8, borderSkipped: false
+      }]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: true,
+      plugins: { legend: { display: false } },
+      scales: {
+        x: { grid: { color: gridColor } },
+        y: { grid: { color: gridColor }, ticks: { callback: v => '₹' + v + 'K Cr' } }
+      }
+    }
+  });
+
+  // ─── 8. EV CHART ──────────────────────────────────────────
+  new Chart(document.getElementById('evChart'), {
+    type: 'line',
+    data: {
+      labels: ['2022', '2023', '2024', '2025', '2026 (Target)'],
+      datasets: [{
+        label: 'EV Chargers in UP',
+        data: [12, 48, 135, 290, 470],
+        borderColor: '#00c853', backgroundColor: 'rgba(0,200,83,0.1)',
+        borderWidth: 3, pointRadius: 6, pointBackgroundColor: '#00c853',
+        fill: true, tension: 0.4
+      }]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: true,
+      plugins: { legend: { display: false } },
+      scales: {
+        x: { grid: { color: gridColor } },
+        y: { grid: { color: gridColor }, beginAtZero: true }
+      }
+    }
+  });
+
+  // ─── 9. ETHANOL CHART ─────────────────────────────────────
+  new Chart(document.getElementById('ethanolChart'), {
+    type: 'bar',
+    data: {
+      labels: ['FY18', 'FY19', 'FY20', 'FY21', 'FY22', 'FY23', 'FY24', 'FY25'],
+      datasets: [{
+        label: 'Ethanol Blending %',
+        data: [2.2, 3.5, 5.0, 7.2, 9.9, 12.1, 15.7, 20.0],
+        backgroundColor: 'rgba(0,200,83,0.7)',
+        borderRadius: 6, borderSkipped: false
+      }]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: true,
+      plugins: { legend: { display: false } },
+      scales: {
+        x: { grid: { color: gridColor } },
+        y: { grid: { color: gridColor }, max: 25, ticks: { callback: v => v + '%' } }
+      }
+    }
+  });
+
+  // ─── 10. CSR DOUGHNUT ─────────────────────────────────────
+  new Chart(document.getElementById('csrChart'), {
+    type: 'doughnut',
+    data: {
+      labels: ['Health, Nutrition & PM Internship', 'Education & Skills', 'Environment', 'Rural Development', 'Sports & Others'],
+      datasets: [{
+        data: [63, 20, 10, 5, 2],
+        backgroundColor: ['#d32f2f','#1976d2','#388e3c','#f57c00','#7b1fa2'],
+        borderColor: '#16213e', borderWidth: 3
+      }]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: true,
+      cutout: '60%',
+      plugins: {
+        legend: { position: 'bottom', labels: { padding: 10, font: { size: 10 } } },
+        tooltip: { callbacks: { label: ctx => ` ${ctx.label}: ${ctx.raw}%` } }
+      }
+    }
+  });
+
+  // ─── SCROLL REVEAL ─────────────────────────────────────────
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+  }, { threshold: 0.08 });
+
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
